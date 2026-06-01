@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="FIT PARK – Transform your body and life with elite training programs, world-class trainers, and state-of-the-art equipment." />
+  <meta name="keywords" content="gym, fitness, bodybuilding, personal training, weight loss, FIT PARK" />
+  <meta name="author" content="FIT PARK" />
+  <title>FIT PARK | Elite Fitness & Performance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;0,900;1,300;1,700&family=Barlow+Condensed:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">FIT<span>PARK</span></div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header id="header">
+    <nav class="navbar container">
+      <a href="#home" class="nav-logo">FIT<span>PARK</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#programs" class="nav-link">Programs</a></li>
+        <li><a href="#trainers" class="nav-link">Trainers</a></li>
+        <li><a href="#pricing" class="nav-link">Pricing</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#pricing" class="nav-cta">Join Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-bg">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1800&q=80" alt="Gym interior" class="hero-img" />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content container">
+        <p class="hero-eyebrow reveal-up">Welcome to FIT PARK</p>
+        <h1 class="hero-headline reveal-up">Transform Your Body,<br /><em>Transform Your Life</em></h1>
+        <p class="hero-desc reveal-up">Elite training programs, world-class coaches, and a community that pushes you beyond limits. Your best self starts here.</p>
+        <div class="hero-actions reveal-up">
+          <a href="#pricing" class="btn btn-primary">Join Now</a>
+          <a href="#programs" class="btn btn-outline">View Programs</a>
+        </div>
+        <div class="hero-stats reveal-up">
+          <div class="hstat"><strong>2,500+</strong><span>Members</span></div>
+          <div class="hstat-divider"></div>
+          <div class="hstat"><strong>40+</strong><span>Expert Trainers</span></div>
+          <div class="hstat-divider"></div>
+          <div class="hstat"><strong>12</strong><span>Years Strong</span></div>
+        </div>
+      </div>
+      <a href="#about" class="hero-scroll" aria-label="Scroll down">
+        <i class="fa-solid fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media reveal-left">
+            <div class="about-img-wrap">
+              <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=900&q=80" alt="Training at FIT PARK" />
+              <div class="about-badge">
+                <span class="badge-num">12</span>
+                <span class="badge-text">Years of Excellence</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-content reveal-right">
+            <p class="section-label">About FIT PARK</p>
+            <h2 class="section-title">More Than a Gym –<br />It's a <em>Lifestyle</em></h2>
+            <p class="about-text">FIT PARK is Casablanca's premier fitness destination. We combine cutting-edge equipment, science-backed training methodologies, and a relentless community spirit to help every member achieve extraordinary results.</p>
+            <p class="about-text">Whether you're a beginner taking your first step or an athlete chasing peak performance, FIT PARK is built for you.</p>
+            <a href="#programs" class="btn btn-primary">Explore Programs</a>
+          </div>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat-card reveal-up">
+            <i class="fa-solid fa-users stat-icon"></i>
+            <span class="stat-num" data-target="2500">0</span><span class="stat-plus">+</span>
+            <p>Active Members</p>
+          </div>
+          <div class="stat-card reveal-up">
+            <i class="fa-solid fa-dumbbell stat-icon"></i>
+            <span class="stat-num" data-target="40">0</span><span class="stat-plus">+</span>
+            <p>Expert Trainers</p>
+          </div>
+          <div class="stat-card reveal-up">
+            <i class="fa-solid fa-gear stat-icon"></i>
+            <span class="stat-num" data-target="300">0</span><span class="stat-plus">+</span>
+            <p>Equipment Pieces</p>
+          </div>
+          <div class="stat-card reveal-up">
+            <i class="fa-solid fa-trophy stat-icon"></i>
+            <span class="stat-num" data-target="12">0</span><span class="stat-plus">+</span>
+            <p>Years Experience</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMS -->
+    <section id="programs" class="programs section section-dark">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <p class="section-label">What We Offer</p>
+          <h2 class="section-title">Training <em>Programs</em></h2>
+          <p class="section-sub">Choose a program tailored to your goals. Every plan is designed by certified professionals to deliver maximum results.</p>
+        </div>
+        <div class="programs-grid">
+          <div class="program-card reveal-up">
+            <div class="program-icon"><i class="fa-solid fa-fire-flame-curved"></i></div>
+            <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=600&q=80" alt="Muscle Building" class="program-img" />
+            <div class="program-body">
+              <h3>Muscle Building</h3>
+              <p>Science-based hypertrophy training designed to maximize muscle growth and strength through progressive overload and expert periodization.</p>
+              <ul class="program-features">
+                <li><i class="fa-solid fa-check"></i> Personalized split programs</li>
+                <li><i class="fa-solid fa-check"></i> Nutrition guidance included</li>
+                <li><i class="fa-solid fa-check"></i> Progress tracking</li>
+              </ul>
+              <a href="#pricing" class="btn btn-sm">Get Started</a>
+            </div>
+          </div>
+          <div class="program-card reveal-up">
+            <div class="program-icon"><i class="fa-solid fa-bolt"></i></div>
+            <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?w=600&q=80" alt="Weight Loss" class="program-img" />
+            <div class="program-body">
+              <h3>Weight Loss</h3>
+              <p>Targeted fat-loss programs combining metabolic conditioning, HIIT, and dietary coaching to burn fat and reveal a leaner, stronger you.</p>
+              <ul class="program-features">
+                <li><i class="fa-solid fa-check"></i> Metabolic testing</li>
+                <li><i class="fa-solid fa-check"></i> Weekly check-ins</li>
+                <li><i class="fa-solid fa-check"></i> Meal plan support</li>
+              </ul>
+              <a href="#pricing" class="btn btn-sm">Get Started</a>
+            </div>
+          </div>
+          <div class="program-card reveal-up">
+            <div class="program-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+            <img src="https://images.unsplash.com/photo-1434596922112-19c563067271?w=600&q=80" alt="Cardio Training" class="program-img" />
+            <div class="program-body">
+              <h3>Cardio Training</h3>
+              <p>Elevate your cardiovascular health and endurance with structured cardio sessions blending steady-state and high-intensity intervals.</p>
+              <ul class="program-features">
+                <li><i class="fa-solid fa-check"></i> VO2 max improvement</li>
+                <li><i class="fa-solid fa-check"></i> Group & solo sessions</li>
+                <li><i class="fa-solid fa-check"></i> Heart rate monitoring</li>
+              </ul>
+              <a href="#pricing" class="btn btn-sm">Get Started</a>
+            </div>
+          </div>
+          <div class="program-card reveal-up">
+            <div class="program-icon"><i class="fa-solid fa-user-shield"></i></div>
+            <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?w=600&q=80" alt="Personal Coaching" class="program-img" />
+            <div class="program-body">
+              <h3>Personal Coaching</h3>
+              <p>One-on-one sessions with a dedicated elite coach who designs, executes, and refines your program for accelerated, sustainable results.</p>
+              <ul class="program-features">
+                <li><i class="fa-solid fa-check"></i> 1-on-1 dedicated coach</li>
+                <li><i class="fa-solid fa-check"></i> Custom program design</li>
+                <li><i class="fa-solid fa-check"></i> 24/7 coach access</li>
+              </ul>
+              <a href="#pricing" class="btn btn-sm">Get Started</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAINERS -->
+    <section id="trainers" class="trainers section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <p class="section-label">The Team</p>
+          <h2 class="section-title">Meet Our <em>Trainers</em></h2>
+          <p class="section-sub">World-class certified professionals dedicated to transforming your fitness journey.</p>
+        </div>
+        <div class="trainers-grid">
+          <div class="trainer-card reveal-up">
+            <div class="trainer-img-wrap">
+              <img src="personaltrainer.webp" alt="Trainer Karim" />
+              <div class="trainer-overlay">
+                <div class="trainer-socials">
+                  <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                  <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                  <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="trainer-info">
+              <h3>Karim Benali</h3>
+              <p>Strength & Conditioning</p>
+            </div>
+          </div>
+          <div class="trainer-card reveal-up">
+            <div class="trainer-img-wrap">
+              <img src="liela.jpg" alt="Trainer Leila" />
+              <div class="trainer-overlay">
+                <div class="trainer-socials">
+                  <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                  <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                  <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="trainer-info">
+              <h3>Leila Mansouri</h3>
+              <p>Weight Loss & Nutrition</p>
+            </div>
+          </div>
+          <div class="trainer-card reveal-up">
+            <div class="trainer-img-wrap">
+              <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=500&q=80" alt="Trainer Youssef" />
+              <div class="trainer-overlay">
+                <div class="trainer-socials">
+                  <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                  <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                  <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="trainer-info">
+              <h3>Youssef Chraibi</h3>
+              <p>Cardio & HIIT Expert</p>
+            </div>
+          </div>
+          <div class="trainer-card reveal-up">
+            <div class="trainer-img-wrap">
+              <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=500&q=80" alt="Trainer Sara" />
+              <div class="trainer-overlay">
+                <div class="trainer-socials">
+                  <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                  <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                  <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="trainer-info">
+              <h3>Sara El Fassi</h3>
+              <p>Personal Coach & Yoga</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="pricing section section-dark">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <p class="section-label">Membership Plans</p>
+          <h2 class="section-title">Choose Your <em>Plan</em></h2>
+          <p class="section-sub">Flexible plans for every goal and budget. No hidden fees. Cancel anytime.</p>
+        </div>
+        <div class="pricing-grid">
+          <div class="pricing-card reveal-up">
+            <div class="pricing-top">
+              <p class="plan-name">Basic</p>
+              <div class="plan-price"><span class="currency">MAD</span><span class="amount">299</span><span class="period">/mo</span></div>
+              <p class="plan-desc">Perfect for beginners ready to start their journey.</p>
+            </div>
+            <ul class="plan-features">
+              <li><i class="fa-solid fa-check"></i> Full gym access</li>
+              <li><i class="fa-solid fa-check"></i> Locker room & showers</li>
+              <li><i class="fa-solid fa-check"></i> Fitness assessment</li>
+              <li><i class="fa-solid fa-check"></i> Group classes (2/week)</li>
+              <li class="disabled"><i class="fa-solid fa-xmark"></i> Personal trainer sessions</li>
+              <li class="disabled"><i class="fa-solid fa-xmark"></i> Nutrition plan</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline-full">Get Started</a>
+          </div>
+          <div class="pricing-card featured reveal-up">
+            <div class="popular-badge">Most Popular</div>
+            <div class="pricing-top">
+              <p class="plan-name">Premium</p>
+              <div class="plan-price"><span class="currency">MAD</span><span class="amount">549</span><span class="period">/mo</span></div>
+              <p class="plan-desc">For serious athletes who want structured results.</p>
+            </div>
+            <ul class="plan-features">
+              <li><i class="fa-solid fa-check"></i> Full gym access</li>
+              <li><i class="fa-solid fa-check"></i> Locker room & showers</li>
+              <li><i class="fa-solid fa-check"></i> Fitness assessment</li>
+              <li><i class="fa-solid fa-check"></i> Unlimited group classes</li>
+              <li><i class="fa-solid fa-check"></i> 4 PT sessions/month</li>
+              <li class="disabled"><i class="fa-solid fa-xmark"></i> Custom nutrition plan</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Get Started</a>
+          </div>
+          <div class="pricing-card reveal-up">
+            <div class="pricing-top">
+              <p class="plan-name">VIP</p>
+              <div class="plan-price"><span class="currency">MAD</span><span class="amount">899</span><span class="period">/mo</span></div>
+              <p class="plan-desc">The complete elite experience with full concierge service.</p>
+            </div>
+            <ul class="plan-features">
+              <li><i class="fa-solid fa-check"></i> Full gym access</li>
+              <li><i class="fa-solid fa-check"></i> VIP locker room</li>
+              <li><i class="fa-solid fa-check"></i> Full fitness assessment</li>
+              <li><i class="fa-solid fa-check"></i> Unlimited group classes</li>
+              <li><i class="fa-solid fa-check"></i> Unlimited PT sessions</li>
+              <li><i class="fa-solid fa-check"></i> Custom nutrition plan</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline-full">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="testimonials section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <p class="section-label">Success Stories</p>
+          <h2 class="section-title">What Members <em>Say</em></h2>
+        </div>
+        <div class="testimonial-carousel reveal-up">
+          <div class="testimonial-track" id="testimonialTrack">
+            <div class="testimonial-slide">
+              <div class="testi-card">
+                <div class="testi-quote"><i class="fa-solid fa-quote-left"></i></div>
+                <p>"FIT PARK completely changed my life. In 6 months I lost 18kg and built strength I never thought possible. The trainers are unreal — always pushing you the right way."</p>
+                <div class="testi-author">
+                  <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Member Omar" />
+                  <div>
+                    <strong>Omar Tazi</strong>
+                    <span>Lost 18kg in 6 months</span>
+                  </div>
+                </div>
+                <div class="testi-stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-slide">
+              <div class="testi-card">
+                <div class="testi-quote"><i class="fa-solid fa-quote-left"></i></div>
+                <p>"The Premium plan was the best investment I've made. Karim designed a full program for me and I've gained 8kg of muscle in under a year. The equipment is top-tier."</p>
+                <div class="testi-author">
+                  <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=100&q=80" alt="Member Nadia" />
+                  <div>
+                    <strong>Nadia Berrada</strong>
+                    <span>Gained 8kg muscle mass</span>
+                  </div>
+                </div>
+                <div class="testi-stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-slide">
+              <div class="testi-card">
+                <div class="testi-quote"><i class="fa-solid fa-quote-left"></i></div>
+                <p>"The community here is what keeps me coming back every day. The VIP plan is worth every dirham — nutrition plan, unlimited coaching, and the results speak for themselves."</p>
+                <div class="testi-author">
+                  <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Member Hamid" />
+                  <div>
+                    <strong>Hamid Oulad</strong>
+                    <span>VIP Member, 2 years</span>
+                  </div>
+                </div>
+                <div class="testi-stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-slide">
+              <div class="testi-card">
+                <div class="testi-quote"><i class="fa-solid fa-quote-left"></i></div>
+                <p>"As a working mom, I needed a plan that fit my schedule. FIT PARK gave me exactly that. Leila is an amazing coach — so understanding and motivating. I feel 10 years younger!"</p>
+                <div class="testi-author">
+                  <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=100&q=80" alt="Member Fatima" />
+                  <div>
+                    <strong>Fatima Alaoui</strong>
+                    <span>Premium Member, 14 months</span>
+                  </div>
+                </div>
+                <div class="testi-stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-controls">
+            <button class="carousel-btn" id="prevBtn" aria-label="Previous"><i class="fa-solid fa-arrow-left"></i></button>
+            <div class="carousel-dots" id="carouselDots"></div>
+            <button class="carousel-btn" id="nextBtn" aria-label="Next"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BMI CALCULATOR -->
+    <section id="bmi" class="bmi section section-dark">
+      <div class="container">
+        <div class="bmi-wrapper reveal-up">
+          <div class="bmi-content">
+            <p class="section-label">Health Tool</p>
+            <h2 class="section-title">BMI <em>Calculator</em></h2>
+            <p>Calculate your Body Mass Index to understand where you stand and pick the right program to reach your goals.</p>
+            <div class="bmi-form">
+              <div class="bmi-inputs">
+                <div class="input-group">
+                  <label for="bmiWeight">Weight</label>
+                  <div class="input-with-unit">
+                    <input type="number" id="bmiWeight" placeholder="e.g. 75" min="1" max="300" />
+                    <span class="unit">kg</span>
+                  </div>
+                </div>
+                <div class="input-group">
+                  <label for="bmiHeight">Height</label>
+                  <div class="input-with-unit">
+                    <input type="number" id="bmiHeight" placeholder="e.g. 175" min="50" max="250" />
+                    <span class="unit">cm</span>
+                  </div>
+                </div>
+              </div>
+              <button class="btn btn-primary" id="calcBmi">Calculate BMI</button>
+            </div>
+          </div>
+          <div class="bmi-result" id="bmiResult">
+            <div class="bmi-score-wrap">
+              <svg class="bmi-gauge" viewBox="0 0 200 110">
+                <path d="M 20 100 A 80 80 0 0 1 180 100" fill="none" stroke="#1a1a1a" stroke-width="18" stroke-linecap="round"/>
+                <path id="gaugeArc" d="M 20 100 A 80 80 0 0 1 180 100" fill="none" stroke="#e50914" stroke-width="18" stroke-linecap="round" stroke-dasharray="251.2" stroke-dashoffset="251.2"/>
+                <text id="bmiScoreText" x="100" y="95" text-anchor="middle" fill="#fff" font-size="28" font-family="Bebas Neue">--</text>
+              </svg>
+              <p class="bmi-category" id="bmiCategory">Enter your details</p>
+            </div>
+            <div class="bmi-scale">
+              <div class="scale-item"><span class="scale-dot underweight"></span>Underweight (&lt;18.5)</div>
+              <div class="scale-item"><span class="scale-dot normal"></span>Normal (18.5–24.9)</div>
+              <div class="scale-item"><span class="scale-dot overweight"></span>Overweight (25–29.9)</div>
+              <div class="scale-item"><span class="scale-dot obese"></span>Obese (≥30)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="gallery section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <p class="section-label">Inside FIT PARK</p>
+          <h2 class="section-title">Our <em>Gallery</em></h2>
+        </div>
+        <div class="gallery-grid reveal-up">
+          <div class="gallery-item large">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80" alt="Gym floor" />
+            <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600&q=80" alt="Weight training" />
+            <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=80" alt="Training session" />
+            <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=600&q=80" alt="Bench press" />
+            <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?w=600&q=80" alt="Cardio zone" />
+            <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
+          </div>
+          <div class="gallery-item tall">
+            <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?w=600&q=80" alt="Personal training" />
+            <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact section section-dark">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal-left">
+            <p class="section-label">Get In Touch</p>
+            <h2 class="section-title">Start Your <em>Journey</em></h2>
+            <p>Ready to transform? Fill out the form and our team will get back to you within 24 hours to discuss your goals and the best plan for you.</p>
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div>
+                  <strong>Location</strong>
+                  <span>123 Boulevard Zerktouni, Casablanca, Morocco</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                <div>
+                  <strong>Phone</strong>
+                  <span>+212 522 000 000</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div>
+                  <strong>Email</strong>
+                  <span>hello@fitpark.ma</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fa-solid fa-clock"></i></div>
+                <div>
+                  <strong>Hours</strong>
+                  <span>Mon–Fri: 06:00–23:00 | Sat–Sun: 08:00–21:00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form-wrap reveal-right">
+            <form id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contactName">Full Name *</label>
+                  <input type="text" id="contactName" name="name" placeholder="Your name" />
+                  <span class="form-error" id="nameError"></span>
+                </div>
+                <div class="form-group">
+                  <label for="contactEmail">Email Address *</label>
+                  <input type="email" id="contactEmail" name="email" placeholder="your@email.com" />
+                  <span class="form-error" id="emailError"></span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="contactPhone">Phone Number</label>
+                <input type="tel" id="contactPhone" name="phone" placeholder="+212 600 000 000" />
+              </div>
+              <div class="form-group">
+                <label for="contactMessage">Message *</label>
+                <textarea id="contactMessage" name="message" rows="5" placeholder="Tell us about your goals..."></textarea>
+                <span class="form-error" id="messageError"></span>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">
+                <span class="btn-text">Send Message</span>
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+              <div class="form-success" id="formSuccess">
+                <i class="fa-solid fa-circle-check"></i>
+                Message sent! We'll be in touch within 24 hours.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">FIT<span>PARK</span></a>
+          <p>Casablanca's premier fitness destination. Transforming bodies and lives since 2012.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#trainers">Trainers</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Programs</h4>
+          <ul>
+            <li><a href="#programs">Muscle Building</a></li>
+            <li><a href="#programs">Weight Loss</a></li>
+            <li><a href="#programs">Cardio Training</a></li>
+            <li><a href="#programs">Personal Coaching</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact-list">
+            <li><i class="fa-solid fa-location-dot"></i> Casablanca</li>
+            <li><i class="fa-solid fa-phone"></i> +212 522 000 000</li>
+            <li><i class="fa-solid fa-envelope"></i> hello@fitpark.ma</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="footerYear"></span> FIT PARK. All rights reserved. Built with passion in Casablanca.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <img src="" alt="Gallery" id="lightboxImg" />
+  </div>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
